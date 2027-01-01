@@ -60,6 +60,7 @@ codex login                  # на сервере без браузера: code
 
 ```bash
 git clone https://github.com/qwwiwi/codex-gpt-image-2-subscription
+mkdir -p ~/.claude/skills
 cp -r codex-gpt-image-2-subscription/skills/codex-image ~/.claude/skills/
 ```
 
@@ -136,6 +137,7 @@ SSE-поток ──► PNG на диск
 В комплекте второй скилл: поиск официального SVG-логотипа любого бренда (Claude, OpenAI, Codex, Telegram, GitHub — база [glincker/thesvg](https://github.com/glincker/thesvg), 5 886 брендов, MIT).
 
 ```bash
+mkdir -p ~/.claude/skills
 cp -r codex-gpt-image-2-subscription/skills/logo-company ~/.claude/skills/
 
 ~/.claude/skills/logo-company/scripts/find-logo.sh codex mono
