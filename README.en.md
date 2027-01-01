@@ -48,6 +48,7 @@ The plugin itself does **not** generate images (its job is code review and tasks
 
 ```bash
 git clone https://github.com/qwwiwi/codex-gpt-image-2-subscription
+mkdir -p ~/.claude/skills
 cp -r codex-gpt-image-2-subscription/skills/codex-image ~/.claude/skills/
 ```
 
@@ -124,6 +125,7 @@ Hard-won gotchas (already handled by the script):
 A second skill ships in this repo: official SVG logo lookup for any brand (Claude, OpenAI, Codex, Telegram, GitHub — powered by [glincker/thesvg](https://github.com/glincker/thesvg), 5,886 brands, MIT).
 
 ```bash
+mkdir -p ~/.claude/skills
 cp -r codex-gpt-image-2-subscription/skills/logo-company ~/.claude/skills/
 
 ~/.claude/skills/logo-company/scripts/find-logo.sh codex mono
